@@ -1,6 +1,6 @@
 Below is a list of conferences/events the team is attending and what features they would like addressed before each one. Once the event is over, we'll move it to the Papers/Presentations section.
 
-Linked Pasts in Mainz (Dec 9-11th) 
+[Linked Pasts](https://docs.google.com/presentation/d/18i7Ml3L3IanhODFIpeI2JpStPqrLVkqDbNINf5cSSsA/edit#slide=id.g487f44ebbe_0_46) in Mainz (Dec 9-11th) 
 
  Would like to show: 
 * Web Annotation Data Model (I think this is done, but check [#116](https://github.com/cwrc/HuViz/issues/116) and [#179](https://github.com/cwrc/HuViz/issues/179) to be sure)
