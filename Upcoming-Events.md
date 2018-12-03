@@ -1,0 +1,14 @@
+Below is a list of conferences/events the team is attending and what features they would like addressed before each one. Once the event is over, we'll move it to the Papers/Presentations section.
+
+Linked Pasts in Mainz (Dec 9-11th) 
+
+ Would like to show: 
+* Web Annotation Data Model (I think this is done, but check #116 and #179 to be sure)
+* external labels rendering in the graph (Geonames ideal, but others welcome!) #180
+
+[INKE 2019](https://docs.google.com/document/d/1oWQVBCenwwiZLVn6piuLgOuHVIM50ycFpj7yQP-NS0U/edit) (January 16th)
+
+Would like to show:
+* Uploading own dataset (this is doable, but would be great if we had a couple examples to show - Kim/Susan to investigate)
+* History function #143
+* Walking the graph #209 + discussion of pathway mode to come
