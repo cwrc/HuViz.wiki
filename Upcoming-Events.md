@@ -12,4 +12,4 @@ Would like to show:
 * Uploading own dataset (this is doable, but would be great if we had a couple examples to show - Kim/Susan to investigate)
 * History function [#143](https://github.com/cwrc/HuViz/issues/143)
 * Walking the graph [#209](https://github.com/cwrc/HuViz/issues/209) + discussion of pathway mode to come
-* Maybe also loading from sparql end point
+* Maybe also show loading from sparql end point
