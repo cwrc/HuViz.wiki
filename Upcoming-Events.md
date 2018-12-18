@@ -11,5 +11,5 @@ Below is a list of conferences/events the team is attending and what features th
 Would like to show:
 * Uploading own dataset (this is doable, but would be great if we had a couple examples to show - Kim/Susan to investigate)
 * History function [#143](https://github.com/cwrc/HuViz/issues/143)
-* Walking the graph [#209](https://github.com/cwrc/HuViz/issues/209) + discussion of pathway mode to come
-* Maybe also show loading from sparql end point
+* Wandering the graph [#209](https://github.com/cwrc/HuViz/issues/209) Walking the graph [#222](https://github.com/cwrc/HuViz/issues/222) 
+* Maybe also show loading from sparql end point [#181](https://github.com/cwrc/HuViz/issues/181)
