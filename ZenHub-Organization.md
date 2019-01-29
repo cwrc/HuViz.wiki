@@ -2,14 +2,17 @@ In order to create a better workflow, we will be using ZenHub to track progress 
 
 Below is a list of the columns (from left to right) and the descriptions of what they should contain. This should help us to organize tickets and Epics, and to stay on top of these items in our weekly meetings. 
 
-## Highest Priority
- - contains a list of the most important, current HuViz issues to be addressed. Should be no longer than 5 issues, with the most important issue at the top.
-
 ## New Issues
  - all newly created issues are automatically placed here. Once they are discussed (in meetings) they should be moved into other columns. This list should form our discussion list for each meeting.
 
+##Pending Prioritization
+ - these issues have been looked at by Susan/Kim but have not yet been ranked in importance or placed in other pipelines.
+
 ## Green Light
  - issues that have been discussed and approved, but are not being worked on yet, should be listed here. Once they are started, they should be moved over into the In Progress column.
+
+## Highest Priority
+ - contains a list of the most important, current HuViz issues to be addressed. Should be no longer than 5 issues, with the most important issue at the top.
 
 ## In Progress
  - issues that have been started and are continuing to be worked on should be listed here. Kim/Susan will monitor this list to make sure that they are in order of importance (most important at top).
