@@ -5,7 +5,7 @@ Below is a list of the columns (from left to right) and the descriptions of what
 ## New Issues
  - all newly created issues are automatically placed here. Once they are discussed (in meetings) they should be moved into other columns. This list should form our discussion list for each meeting.
 
-##Pending Prioritization
+## Pending Prioritization
  - these issues have been looked at by Susan/Kim but have not yet been ranked in importance or placed in other pipelines.
 
 ## Green Light
